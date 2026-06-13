@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CryPtonix.Root | الهكر كربتون</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(0,255,170,.15),transparent 30%),
+    radial-gradient(circle at 80% 60%,rgba(0,170,255,.15),transparent 30%);
+    z-index:-1;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:1000px;
+}
+
+.logo{
+    font-size:4rem;
+    font-weight:900;
+    color:#00ffb3;
+    text-shadow:0 0 20px #00ffb3;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1.3rem;
+    color:#ccc;
+}
+
+.typing{
+    margin-top:25px;
+    color:#00d9ff;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 35px;
+    background:linear-gradient(45deg,#00ffb3,#00d9ff);
+    color:#000;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 25px #00ffb3;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#00ffb3;
+}
+
+.about{
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:40px;
+    line-height:2;
+    text-align:center;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#0d0d0d;
+    border:1px solid rgba(0,255,179,.15);
+    border-radius:18px;
+    padding:30px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#00ffb3;
+    box-shadow:0 0 25px rgba(0,255,179,.2);
+}
+
+.card h3{
+    color:#00ffb3;
+    margin-bottom:15px;
+}
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:8px;
+}
+
+.bar{
+    background:#1a1a1a;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.fill{
+    height:10px;
+    background:linear-gradient(90deg,#00ffb3,#00d9ff);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-top:50px;
+}
+
+.glow{
+    color:#00ffb3;
+}
+
+.code-bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    opacity:.03;
+    pointer-events:none;
+    z-index:-1;
+    font-size:12px;
+    white-space:pre;
+    overflow:hidden;
+    color:#00ffb3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="code-bg">
+010101010101010101010101010101010101010101
+CRYPtonix.Root Security Researcher
+010101010101010101010101010101010101010101
+</div>
+
+<header>
+<div class="hero">
+
+<h1 class="logo">CryPtonix.Root</h1>
+
+<p class="subtitle">
+الهكر كربتون | Security Researcher
+</p>
+
+<div class="typing" id="typing"></div>
+
+<a href="#about" class="btn">استكشف المزيد</a>
+
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">من أنا</h2>
+
+<div class="about">
+متخصص في مجال الأمن السيبراني واكتشاف الثغرات الأمنية وتحليل الأنظمة والشبكات.
+أمتلك خبرة في Bug Bounty و Web Security و OSINT و CTF بالإضافة إلى تطوير الأدوات البرمجية
+والحلول التقنية باستخدام عدة لغات برمجة وتقنيات مختلفة.
+</div>
+</section>
+
+<section>
+<h2 class="section-title">التخصصات</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Bug Bounty</h3>
+<p>البحث عن الثغرات الأمنية وتحليل التطبيقات واكتشاف نقاط الضعف.</p>
+</div>
+
+<div class="card">
+<h3>Bug Hunter</h3>
+<p>اختبار الأنظمة والتطبيقات واكتشاف الثغرات وتحليلها.</p>
+</div>
+
+<div class="card">
+<h3>CTF Player</h3>
+<p>حل تحديات الأمن السيبراني واكتساب مهارات هجومية ودفاعية.</p>
+</div>
+
+<div class="card">
+<h3>OSINT</h3>
+<p>جمع وتحليل المعلومات من المصادر المفتوحة.</p>
+</div>
+
+<div class="card">
+<h3>Networks</h3>
+<p>فهم البنية التحتية للشبكات وتحليل البروتوكولات والخدمات.</p>
+</div>
+
+<div class="card">
+<h3>Web Security</h3>
+<p>اختبار أمن تطبيقات الويب وتحليل الثغرات الأمنية.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">المهارات البرمجية</h2>
+
+<div class="skill">
+<span>Python</span>
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+</div>
+
+<div class="skill">
+<span>PHP</span>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<span>HTML / CSS</span>
+<div class="bar"><div class="fill" style="width:98%"></div></div>
+</div>
+
+<div class="skill">
+<span>C++</span>
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<span>C#</span>
+<div class="bar"><div class="fill" style="width:82%"></div></div>
+</div>
+
+</section>
+
+<section>
+<h2 class="section-title">الإنجازات</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Security Research</h3>
+<p>البحث والتحليل المستمر في مجال الأمن السيبراني واكتشاف الثغرات.</p>
+</div>
+
+<div class="card">
+<h3>Web Assessment</h3>
+<p>تقييم أمان تطبيقات الويب وتحليل المخاطر الأمنية.</p>
+</div>
+
+<div class="card">
+<h3>Network Analysis</h3>
+<p>فحص وتحليل الشبكات واكتشاف نقاط الضعف المحتملة.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h3 class="glow">© 2026 CryPtonix.Root | الهكر كربتون</h3>
+<p>All Rights Reserved</p>
+</footer>
+
+<script>
+const texts = [
+"Bug Bounty Hunter",
+"Security Researcher",
+"CTF Player",
+"OSINT Specialist",
+"Network Analyst",
+"Web Security Enthusiast"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+    if(count === texts.length){
+        count = 0;
+    }
+
+    currentText = texts[count];
+    letter = currentText.slice(0, ++index);
+
+    document.getElementById("typing").textContent = letter;
+
+    if(letter.length === currentText.length){
+        count++;
+        index = 0;
+        setTimeout(type,1500);
+    } else {
+        setTimeout(type,100);
+    }
+})();
+</script>
+
+</body>
+</html>
