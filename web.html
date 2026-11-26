@@ -53,16 +53,29 @@ header{
     padding:4px;
     background:linear-gradient(45deg,#00ffb3,#00d9ff);
     box-shadow:0 0 28px rgba(0,255,179,.35);
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
 
-.avatar-wrap img{
+.avatar-inner{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    background:#050505;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.avatar-inner img{
     width:100%;
     height:100%;
     object-fit:cover;
     object-position:center;
-    border-radius:50%;
+    transform:scale(1.85);
     display:block;
-    background:#050505;
 }
 
 .logo{
@@ -217,7 +230,9 @@ CRYPtonix.Root Security Researcher
 <div class="hero">
 
 <div class="avatar-wrap">
-    <img id="hero-emblem" alt="شعار السيفين والنخلة">
+    <div class="avatar-inner">
+        <img src="https://l.top4top.io/p_398206vqu1.jpg" alt="CryPtonix.Root Logo">
+    </div>
 </div>
 
 <h1 class="logo">CryPtonix.Root</h1>
